@@ -1,0 +1,14 @@
+# Arquivos compilados
+build/
+dist/
+
+# Arquivos privados do NetBeans
+nbproject/private/
+nbbuild/
+
+# Arquivos de log
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
