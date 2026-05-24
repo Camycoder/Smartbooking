@@ -2,9 +2,10 @@
 build/
 dist/
 
-# Arquivos privados do NetBeans
+# Arquivos privados e gerados pelo NetBeans
 nbproject/private/
 nbbuild/
+nbbuild.xml
 
 # Arquivos de log
 *.log
